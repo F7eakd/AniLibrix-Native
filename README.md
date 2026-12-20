@@ -1,5 +1,7 @@
 # AniLibrix Native
 
+[По-русски](README.ru.md)
+
 Swift 6, SwiftUI and AVKit for Apple silicon and macOS 15+. Run `bash build.sh` from the project directory with Apple Command Line Tools installed. The resulting app is signed ad hoc for local use.
 
 Run model checks with `swiftc -swift-version 6 Models.swift Transfer.swift Tests.swift -o /tmp/ani-tests && /tmp/ani-tests`.
